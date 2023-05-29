@@ -31,6 +31,10 @@ formula: c = m^2 mod n, where  m - message
 ### Time complexity vs file size (encrypt and decrypt)
 ### Memory usage vs file size (encrypt and decrypt)
 ### Time complexity vs file size (key generation)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/f1b1cea1-6c31-4d5e-98c8-771edc625299)
+
 ### Memory usage vs file size (key generation)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/61d79ea8-cbe6-4140-97f2-3402d8d7c0a2)
+
 ### Comparison with built-in algorithms
 # Conclusions
