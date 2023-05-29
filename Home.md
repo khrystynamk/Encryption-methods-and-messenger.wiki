@@ -1,5 +1,3 @@
-Welcome to the Encryption-methods-and-messenger wiki!
-
 
 У цьому проекті проаналізовано п'ять алгоритмів шифрування із відкритим ключем:
 
