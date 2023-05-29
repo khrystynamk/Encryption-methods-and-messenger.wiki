@@ -1,5 +1,6 @@
+Welcome to Encryption-methods-and-messenger!
 
-У цьому проекті проаналізовано п'ять алгоритмів шифрування із відкритим ключем:
+Five public-key encryption algorithms are analyzed in this project:
 
 * RSA (Rivest–Shamir–Adleman)
 * Rabin cryptosystem
@@ -7,4 +8,4 @@
 * ElGamal encryption system
 * Elliptic-curve cryptography (ECC)
 
-А також написано месенджер із використанням socket та шифруванням за допомогою алгоритму ElGamal
+Also implemented a messenger using socket and encryption using the ElGamal algorithm.
