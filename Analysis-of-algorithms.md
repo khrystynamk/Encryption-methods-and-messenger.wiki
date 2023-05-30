@@ -1,6 +1,38 @@
 # Algorithms
 ### RSA (Rivest–Shamir–Adleman)
 
+RSA algorithm is an asymmetric cryptography algorithm. Asymmetric actually means that it works on two different keys i.e. Public Key and Private Key. As the name describes that the Public Key is given to everyone and the Private key is kept private.
+
+**Algorithm:**
+**Public key:**
+Select two prime numbers. Suppose P = 53 and Q = 59.
+Now First part of the Public key: n = P*Q = 3127.
+ We also need a small exponent say e : 
+But e Must be an integer and not be a factor of Φ(n). 
+1 < e < Φ(n)
+Our Public Key is made of n and e.
+**Private key:**
+We need to calculate Φ(n) :
+Such that Φ(n) = (P-1)(Q-1) so,  Φ(n) = 3016
+Now calculate Private Key, d : 
+d = (k*Φ(n) + 1) / e for some integer k.
+For k = 2, the value of d is 2011.
+
+Now we are ready with our – Public Key ( n = 3127 and e = 3) and Private Key(d = 2011)
+
+**Pros of RSA:**
+1. Security: RSA provides a high level of security due to the mathematical properties of factoring large prime numbers. The encryption and decryption keys are mathematically related but computationally difficult to derive one from the other.
+2. Public-Key Cryptography: RSA uses a public-key system, where the encryption key is made public, allowing anyone to encrypt data. The corresponding decryption key is kept private by the recipient. This enables secure communication over insecure channels without the need for a shared secret key.
+3. Digital Signatures: RSA can be used to generate digital signatures, which are used for authentication and integrity verification of messages. Digital signatures provide a way to verify the authenticity of the sender and ensure that the message has not been tampered with during transmission.
+4. Wide Adoption: RSA has been widely adopted and implemented in various cryptographic systems, making it interoperable across different platforms and technologies. It is supported by numerous software libraries and cryptographic standards.
+
+**Cons of RSA:**
+1. Computational Intensity: RSA encryption and decryption operations involve large prime number calculations, which can be computationally intensive and slow for very large numbers. This can impact performance in resource-constrained environments or when processing a large volume of data.
+2. Key Length: The security of RSA relies on the difficulty of factoring large prime numbers. As computing power increases over time, longer key lengths are required to maintain the same level of security. Longer key lengths result in the larger ciphertext and slower operations.
+3. Key Management: RSA requires careful management of keys. The private key must be kept secret to maintain security, while the public key can be freely distributed. Key distribution and key storage can be challenging in certain scenarios, especially when dealing with a large number of users or devices.
+4. Vulnerability to Quantum Computing: RSA is vulnerable to attacks by quantum computers capable of efficiently factoring large numbers. As quantum computing technology advances, it poses a potential threat to RSA's security. Post-quantum cryptography algorithms are being developed as a potential replacement.
+
+**RSA (Rivest-Shamir-Adleman)** is a popular public-key encryption algorithm widely used in modern cryptography. It is based on the mathematical difficulty of factoring large prime numbers. The algorithm offers several advantages, including high security, public-key cryptography, and support for digital signatures. RSA enables secure communication over insecure channels without the need for a shared secret key and allows for authentication and integrity verification of messages through digital signatures. However, RSA does have some drawbacks, such as its computational intensity, key length requirements, key management challenges, and vulnerability to quantum computing attacks. Despite these limitations, RSA remains widely adopted and implemented in various cryptographic systems, ensuring interoperability and compatibility across different platforms and technologies. It's important to consider RSA's pros and cons, as well as alternative encryption algorithms when choosing the most suitable cryptographic solution for specific requirements and contexts.
 
 
 ###  Rabin cryptosystem
