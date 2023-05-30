@@ -111,6 +111,48 @@ Decoding:
 Message decrypted.
 
 ### Elliptic-curve cryptography (ECC)
+Elliptic curve cryptography (ECC) is a method based on elliptic curves to determine a public key used for encryption, key exchange, digital signatures, and more. 
+
+The security of elliptic curve cryptography is based on the complexity of solving the discrete logarithm (DLP) problem. Given a point P on an elliptic curve and another point Q, finding an integer k such that kP = Q is computationally impracticable. This is the basis for key exchange and digital signatures. 
+
+ECC offers the advantage of smaller key sizes compared to alternatives like RSA, reducing resource requirements. Common curves include secp256r1, secp384r1, and secp521r1. Elliptic curve is described by such equation y^2 = x^3 + ax + b.The coordinates here are to be chosen from a fixed finite field of characteristic not equal to 2 or 3, or the curve equation will be somewhat more complicated.
+
+The speed and efficiency of ECC depend on factors like curve selection, implementation optimizations, and underlying hardware.
+
+**How does encryption work?**
+
+We have our users Alice and Bob, each of them generates a pair of private and public keys. 
+
+The next stage is the generation of a shared secret. To do this, Alice needs to get Bob's public key and multiply it with her private key. This process follows the Diffie-Hellman protocol, which allows two participants with no prior knowledge of each other to obtain a shared secret key using an insecure communication channel. 
+
+Alice then generates an encryption key and an impersonation key (to generate authentication data) using the shared secret. It encodes messages using a symmetric encryption algorithm, in our case AES (Advanced Encrypting Standard). This algorithm has 4 main operations: byte swapping, row shifting, column shuffling, and adding a round key. Alice then creates a tag and sends the tag, public key, and encrypted message to Bob. 
+
+It repeats the algorithm and compares the tags. If they match, he can decode the message, otherwise the excavation will not take place.
+
+
+**Advantages:**
+
+* Strong Security: ECC provides robust security with smaller key sizes, making it computationally efficient and suitable for resource-constrained devices.
+
+* Efficiency: ECC requires fewer computational resources for key operations, resulting in faster computations and reduced storage requirements.
+
+* Bandwidth and Storage Efficiency: ECC's smaller key sizes reduce bandwidth and storage requirements for transmitting and managing cryptographic data.
+
+* Scalability: ECC is scalable, allowing for a wide range of key sizes and curves to meet varying security requirements.
+
+* Future-Proofing: ECC offers potential resistance to attacks from quantum computers, making it a candidate for post-quantum cryptography.
+
+**Considerations:**
+
+* Complexity: ECC implementation and parameter selection require specialized knowledge and expertise to avoid vulnerabilities.
+
+* Limited Standardization: Careful selection of standardized curves is essential for interoperability and security.
+
+* Implementation Vulnerabilities: ECC implementations may be susceptible to side-channel attacks or implementation-specific flaws.
+
+* Key Distribution: Secure key distribution mechanisms must be established to ensure the confidentiality of keys.
+
+* Adoption and Interoperability: ECC adoption has been slower compared to other algorithms, and interoperability challenges may arise when integrating systems using different cryptographic algorithms.
 
 # Analysis
 ### Time complexity vs file size (encrypt and decrypt)
