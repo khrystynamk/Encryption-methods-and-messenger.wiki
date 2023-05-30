@@ -218,11 +218,11 @@ Also, ECC is considered more resistant to attacks from quantum computers compare
 
 **ELGamal**
 
-+ Security depends on the complexity of decomposing large integers.
++Security depends on the complexity of decomposing large integers.
 
-+ The security of the ElGamal algorithm depends on the complexity of calculating large simple modules.
++The security of the ElGamal algorithm depends on the complexity of calculating large simple modules.
 
-+ In the El-Gamal encryption process, a new random k is chosen for each message, which is used to calculate the encrypted values, so the resulting ciphertext will be different. This randomness of the choice of k makes El-Gamal's scheme more resistant to cryptanalytic attacks, particularly attacks based on statistical analyzes or the use of repeated encryptions with the same key.
++In the El-Gamal encryption process, a new random k is chosen for each message, which is used to calculate the encrypted values, so the resulting ciphertext will be different. This randomness of the choice of k makes El-Gamal's scheme more resistant to cryptanalytic attacks, particularly attacks based on statistical analyzes or the use of repeated encryptions with the same key.
 
-- The disadvantage of ElGamal is that the encrypted text is twice as large as the plaintext.
-- Key Management: ElGamal Encryption requires the management of large keys, which can be difficult to distribute and store securely.
+-The disadvantage of ElGamal is that the encrypted text is twice as large as the plaintext.
+-Key Management: ElGamal Encryption requires the management of large keys, which can be difficult to distribute and store securely.
