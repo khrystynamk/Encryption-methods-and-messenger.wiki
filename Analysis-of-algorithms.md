@@ -67,6 +67,33 @@ The signer holds a value x (0<x<q-1) as private key, and its public key (y where
 
 ### ElGamal encryption system
 
+The ElGamal algorithm is an alternative to RSA for public key encryption, based on the complexity of computing discrete logarithms, namely: it is based on the Diffie-Hellman principle. The cryptosystem includes an encryption algorithm and a digital signature algorithm.
+
+ELGamal algorithm description for example with Alice and Bob users:
+
+Parameter generation:
+
+A large number p is randomly chosen to serve as a module.
+
+An integer a for Alice and b for Bob is randomly chosen, such that 1 < = a, b < = p-2 and a, b are mutually positive with p-1.
+
+Public keys are calculated:
+
+For Alice: A = g^a mod p, where g is a primitive root modulo p.
+
+For Bob: B = g^b mod p.
+
+Encryption:
+key is a random number that is mutually simple with the module. The key for each message is regenerated.
+public_key - public key of the interlocutor
+Compute key for encryption - public_key ^ key mod p
+open_key - g^key mod p, a public key that is transmitted along with the message to the interlocutor.
+
+Decoding:
+back_key = open_key^secret_key mod p
+
+Message decrypted.
+
 ### Elliptic-curve cryptography (ECC)
 
 # Analysis
