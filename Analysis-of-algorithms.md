@@ -211,11 +211,13 @@ In general, this algorithm is used more for educational purposes and research th
 
 **ECC**
 
-ECC offers the advantage of smaller key sizes compared to other public key algorithms like RSA, resulting in faster computations, reduced storage requirements, and improved efficiency, especially for resource-constrained devices.
++ECC offers the advantage of smaller key sizes compared to other public key algorithms like RSA, resulting in faster computations, reduced storage requirements, and improved efficiency, especially for resource-constrained devices.
 
-ECC can provide the same level of security as RSA with significantly smaller key sizes.
++ECC can provide the same level of security as RSA with significantly smaller key sizes.
 
-Also, ECC is considered more resistant to attacks from quantum computers compared to traditional algorithms like RSA. But all of this requires some complex mathematical calculations and specialized knowledge.
++Also, ECC is considered more resistant to attacks from quantum computers compared to traditional algorithms like RSA.
+
+-But all of this requires some complex mathematical calculations and specialized knowledge.
 
 
 **ELGamal**
