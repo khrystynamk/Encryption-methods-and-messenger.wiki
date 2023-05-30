@@ -63,6 +63,21 @@ The signer holds a value x (0<x<q-1) as private key, and its public key (y where
  - A random number chosen from (2, q - 1) is a **private key**
  - Computed g^signing_key mod(p) is **public_key**
 
+**Signing process:**
+The input to this algorithm is a message and encoded tuple, which represents a signature.
+- Choose a random element r in (1, p-1)
+- Compute C1 = ( g^r mod p) mod q
+- Compute C2 = (int(SHA1(F)) + aC1)r^-1 mod(q)
+- If C1=0 or C2=0, a new random value of r should be chosen and C1, C2 to be recomputed.
+- Output (C1, C2) as signature on the file F.
+
+**Verification process:**
+The input to this algorithm is a message, encoded tuple of C1 and C2, which represents a signature.
+- Compute t1 = int(SHA256(message))C2^-1 mod(q)
+- Compute t2 = (C2^-1 * C1) mod(q)
+- By comparing (g^t1 * h^t2 mod(p)) mod(q)  and  C1, determine whether it is a valid signature or not
+
+
 
 
 ### ElGamal encryption system
