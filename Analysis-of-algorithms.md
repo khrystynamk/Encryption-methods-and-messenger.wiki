@@ -34,9 +34,14 @@ Their security relies on the discrete logarithm problem in a prime finite field 
 
 # Analysis
 ### Time complexity vs file size (encrypt and decrypt)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/7ca61874-a852-49fc-a632-3471f5ef2f11)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/e2499f19-2e99-4e48-8b5b-1e65cc9fc2fd)
+
 
 
 ### Memory usage vs file size (encrypt and decrypt)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/c00cf59f-f7ad-454a-bba7-265e41ec2a3b)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/90e5f7d3-371a-4871-a80d-4359d0cf8f7c)
 
 
 ### Time complexity (key generation)
