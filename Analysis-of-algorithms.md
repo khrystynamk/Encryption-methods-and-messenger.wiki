@@ -84,14 +84,14 @@ For Alice: A = g^a mod p, where g is a primitive root modulo p.
 For Bob: B = g^b mod p.
 
 Encryption:
-key is a random number that is mutually simple with the module. The key for each message is regenerated.
-public_key - public key of the interlocutor
+* key is a random number that is mutually simple with the module. The key for each message is regenerated.
+* public_key - the public key of the interlocutor
 
-Compute key for encryption - public_key ^ key mod p
-open_key - g^key mod p, a public key that is transmitted along with the message to the interlocutor.
+* Compute key for encryption - public_key ^ key mod p
+* open_key - g^key mod p, a public key that is transmitted along with the message to the interlocutor.
 
 Decoding:
-back_key = open_key^secret_key mod p
+* back_key = open_key^secret_key mod p
 
 Message decrypted.
 
