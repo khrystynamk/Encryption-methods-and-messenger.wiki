@@ -42,6 +42,8 @@ As we can see, the rate of key generation in Rabin Cryptosystem and ElGamal fluc
 ### Memory usage vs file size (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/61d79ea8-cbe6-4140-97f2-3402d8d7c0a2)
 
-The memory usage during RabinCryptosystem key generation is  low since it primarily involves generating prime numbers.
+* Rabin Cryptosystem: The memory usage during RabinCryptosystem key generation is  low since it primarily involves generating prime numbers.
+
+* RSA: RSA key generation requires more memory compared to RabinCryptosystem due to the need for larger prime numbers and additional calculations. The memory usage can increase with larger file sizes during key generation due to the increased computational requirements.
 
 # Conclusions
