@@ -39,12 +39,12 @@ Their security relies on the discrete logarithm problem in a prime finite field 
 ### Memory usage vs file size (encrypt and decrypt)
 
 
-### Time complexity vs file size (key generation)
+### Time complexity (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/f1b1cea1-6c31-4d5e-98c8-771edc625299)
 
 As we can see, the rate of key generation in Rabin Cryptosystem and ElGamal fluctuates slightly, while in RSA the generation time increases proportionally with the increase of the key length.
 
-### Memory usage vs file size (key generation)
+### Memory usage  (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/61d79ea8-cbe6-4140-97f2-3402d8d7c0a2)
 
 * Rabin Cryptosystem: The memory usage during RabinCryptosystem key generation is  low since it primarily involves generating prime numbers.
