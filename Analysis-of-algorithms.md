@@ -199,6 +199,12 @@ It repeats the algorithm and compares the tags. If they match, he can decode the
 * ElGamal: Similar to RSA, ElGamal key generation involves generating large prime numbers and additional parameters. The memory usage during ElGamal key generation is generally higher compared to RabinCryptosystem, but lower than RSA. The memory usage does not have a significant correlation with the file size during key generation.
 
 # Conclusions
+**Rabin Cryptosystem**
++The advantage of the algorithm is the simple generation of the key and the difficulty of decoding,  that could be proven to be as hard as factoring.
+
+-The algorithm returns four roots, one of which is true, which requires additional algorithms to determine the true root.
+
+In general, this algorithm is used more for educational purposes and research than in practice. For this, there are more effective algorithms for practical use.
 
 **ECC**
 
@@ -207,3 +213,5 @@ ECC offers the advantage of smaller key sizes compared to other public key algor
 ECC can provide the same level of security as RSA with significantly smaller key sizes.
 
 Also, ECC is considered more resistant to attacks from quantum computers compared to traditional algorithms like RSA. But all of this requires some complex mathematical calculations and specialized knowledge.
+
+
