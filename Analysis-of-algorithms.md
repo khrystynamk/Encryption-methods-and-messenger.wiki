@@ -43,6 +43,7 @@ Their security relies on the discrete logarithm problem in a prime finite field 
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/f1b1cea1-6c31-4d5e-98c8-771edc625299)
 
 Rabin and ElGamal: As we can see, the rate of key generation in Rabin Cryptosystem and ElGamal fluctuates slightly.
+
 RSA: RSA key generation time  increases proportionally with the increase of the key length.
 
 ### Memory usage  (key generation)
