@@ -42,9 +42,9 @@ Their security relies on the discrete logarithm problem in a prime finite field 
 ### Time complexity (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/f1b1cea1-6c31-4d5e-98c8-771edc625299)
 
-Rabin and ElGamal: As we can see, the rate of key generation in Rabin Cryptosystem and ElGamal fluctuates slightly.
+* Rabin and ElGamal: As we can see, the rate of key generation in Rabin Cryptosystem and ElGamal fluctuates slightly.
 
-RSA: RSA key generation time  increases proportionally with the increase of the key length.
+* RSA: RSA key generation time  increases proportionally with the increase of the key length.
 
 ### Memory usage  (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/61d79ea8-cbe6-4140-97f2-3402d8d7c0a2)
