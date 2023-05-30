@@ -43,5 +43,5 @@ formula: c = m^2 mod n, where  m - message
 ### Memory usage vs file size (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/61d79ea8-cbe6-4140-97f2-3402d8d7c0a2)
 
-### Comparison with built-in algorithms
+
 # Conclusions
