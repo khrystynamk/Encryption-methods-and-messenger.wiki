@@ -200,6 +200,7 @@ It repeats the algorithm and compares the tags. If they match, he can decode the
 
 # Conclusions
 **Rabin Cryptosystem**
+
 +The advantage of the algorithm is the simple generation of the key and the difficulty of decoding,  that could be proven to be as hard as factoring.
 
 -The algorithm returns four roots, one of which is true, which requires additional algorithms to determine the true root.
