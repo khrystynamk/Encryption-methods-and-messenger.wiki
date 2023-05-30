@@ -230,3 +230,11 @@ In general, this algorithm is used more for educational purposes and research th
 
 -The disadvantage of ElGamal is that the encrypted text is twice as large as the plaintext.
 -Key Management: ElGamal Encryption requires the management of large keys, which can be difficult to distribute and store securely.
+
+**DSA**
+DSA uses mathematical functions and calculations to create a digital signature consisting of two 160-bit numbers, which are created by using message digest and private key. The verification is done by using the public key.
+
+DSA benefits:
+- Message authentication
+- Integrity verification
+- Non-repudiation (the assurance that someone cannot deny the validity of something)
