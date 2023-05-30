@@ -51,4 +51,6 @@ As we can see, the rate of key generation in Rabin Cryptosystem and ElGamal fluc
 
 * RSA: RSA key generation requires more memory compared to RabinCryptosystem due to the need for larger prime numbers and additional calculations. The memory usage can increase with larger file sizes during key generation due to the increased computational requirements.
 
+* ElGamal: Similar to RSA, ElGamal key generation involves generating large prime numbers and additional parameters. The memory usage during ElGamal key generation is generally higher compared to RabinCryptosystem, but lower than RSA. The memory usage does not have a significant correlation with the file size during key generation.
+
 # Conclusions
