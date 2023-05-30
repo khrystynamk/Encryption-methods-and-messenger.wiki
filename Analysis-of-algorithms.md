@@ -102,12 +102,26 @@ Message decrypted.
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/7ca61874-a852-49fc-a632-3471f5ef2f11)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/e2499f19-2e99-4e48-8b5b-1e65cc9fc2fd)
 
+* Rabin: The encryption time increases slightly with the file size, but the decryption time increases significantly
 
+* RSA: The encryption and decryption time increases proportionally with the size of the file.
+
+
+* ElGamal: The encryption and decryption time is proportionally insignificant with the size of the file.
+
+* ECC: The fastest algorithm.
 
 ### Memory usage vs file size (encrypt and decrypt)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/c00cf59f-f7ad-454a-bba7-265e41ec2a3b)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/90e5f7d3-371a-4871-a80d-4359d0cf8f7c)
 
+* Rabin: RabinCryptosystem: RabinCryptosystem typically has low memory usage since it involves modular arithmetic operations and does not require large storage for encryption and decryption keys. The memory usage is generally not significantly affected by the file size.
+
+* RSA: RSA generally requires more memory compared to RabinCryptosystem due to the need for larger key sizes. The memory usage also increase with larger files since they require more operations during encryption and decryption.
+
+* ECC: ECC is known for its compactness, resulting in lower memory usage compared to RSA. ECC utilizes smaller key sizes, which contributes to reduced memory requirements. The memory usage does not scale significantly with the file size.
+
+* ElGamal: Uses a lot of memory for encoding, but similar to ESS works for decryption.
 
 ### Time complexity (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/f1b1cea1-6c31-4d5e-98c8-771edc625299)
@@ -115,6 +129,8 @@ Message decrypted.
 * Rabin and ElGamal: As we can see, the rate of key generation in Rabin Cryptosystem and ElGamal fluctuates slightly.
 
 * RSA: RSA key generation time  increases proportionally with the increase of the key length.
+
+
 
 ### Memory usage  (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/61d79ea8-cbe6-4140-97f2-3402d8d7c0a2)
