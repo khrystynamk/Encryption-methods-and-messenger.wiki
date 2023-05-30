@@ -22,6 +22,11 @@ formula: c = m^2 mod n, where  m - message
 * Determination of the true root
 
 ### Digital Signature Algorithm (DSA)
+The Digital Signature Algorithm (DSA) is a public-key cryptosystem, based on the mathematical concept of modular exponentiation and the discrete logarithm problem (DLP). The problem is believed to be difficult, and it has been proved as such (and therefore secure) for more than 30 years.
+The cryptographic strength is linked to the magnitude of p and q. The signer holds a value x (0<x<q-1) as private key, and its public key (y where 𝑦=𝑔𝑥 mod 𝑝) is distributed. In 2017, a sufficient size is deemed to be 2048 bits for p and 256 bits for q. The algorithm can only be used for authentication (digital signature) and cannot be used for confidentiality (encryption).
+The values (p,q,g) are called domain parameters; they are not sensitive but must be shared by both parties (the signer and the verifier). Different signers can share the same domain parameters with no security concerns.
+Their security relies on the discrete logarithm problem in a prime finite field (the original DSA) or in an elliptic curve field (ECDSA, faster and with smaller keys, to be used in new applications).
+
 
 ### ElGamal encryption system
 
