@@ -201,6 +201,7 @@ It repeats the algorithm and compares the tags. If they match, he can decode the
 # Conclusions
 
 **ECC**
+
 ECC offers the advantage of smaller key sizes compared to other public key algorithms like RSA, resulting in faster computations, reduced storage requirements, and improved efficiency, especially for resource-constrained devices.
 
 ECC can provide the same level of security as RSA with significantly smaller key sizes.
