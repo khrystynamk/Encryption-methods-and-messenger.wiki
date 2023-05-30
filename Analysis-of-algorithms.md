@@ -67,7 +67,7 @@ The signer holds a value x (0<x<q-1) as private key, and its public key (y where
 
 ### ElGamal encryption system
 
-The ElGamal algorithm is an alternative to RSA for public key encryption, based on the complexity of computing discrete logarithms, namely: it is based on the Diffie-Hellman principle. The cryptosystem includes an encryption algorithm and a digital signature algorithm.
+The ElGamal algorithm is an alternative to RSA for public key encryption, based on the complexity of computing discrete logarithms, namely: it is based on the Diffie-Hellman principle. It uses the mathematical properties of primes and primitive roots to ensure data privacy and message integrity. The cryptosystem includes an encryption algorithm and a digital signature algorithm.
 
 ELGamal algorithm description for example with Alice and Bob users:
 
