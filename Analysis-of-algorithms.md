@@ -158,8 +158,9 @@ It repeats the algorithm and compares the tags. If they match, he can decode the
 
 # Analysis
 ### Time complexity vs file size (encrypt and decrypt)
-![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/7ca61874-a852-49fc-a632-3471f5ef2f11)
-![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/e2499f19-2e99-4e48-8b5b-1e65cc9fc2fd)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/cf0bab7b-02fc-4b00-845e-34386ee5f4bb)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/311c6a0d-b1ab-458f-9800-2d78ffb83d69)
+
 
 * Rabin: The encryption time increases slightly with the file size, but the decryption time increases significantly
 
@@ -171,8 +172,9 @@ It repeats the algorithm and compares the tags. If they match, he can decode the
 * ECC: The fastest algorithm.
 
 ### Memory usage vs file size (encrypt and decrypt)
-![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/c00cf59f-f7ad-454a-bba7-265e41ec2a3b)
-![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/90e5f7d3-371a-4871-a80d-4359d0cf8f7c)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/c6a21f83-b9cc-486d-aa25-f7ec62f21d8b)
+![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/c3d673aa-4eb0-439a-a6d5-000e17307779)
+
 
 * Rabin: RabinCryptosystem: RabinCryptosystem typically has low memory usage since it involves modular arithmetic operations and does not require large storage for encryption and decryption keys. The memory usage is generally not significantly affected by the file size.
 
