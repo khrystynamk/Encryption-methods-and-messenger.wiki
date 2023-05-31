@@ -164,7 +164,7 @@ It repeats the algorithm and compares the tags. If they match, he can decode the
 
 * Rabin: The encryption time increases slightly with the file size, but the decryption time increases significantly
 
-* RSA: The encryption and decryption time increases proportionally with the size of the file.
+* RSA: Сompared to all algorithms, RSA encryption works the slowest, but decryption is faster, about the same as in ElGamal and ECC.
 
 
 * ElGamal: The encryption and decryption time is proportionally insignificant with the size of the file.
