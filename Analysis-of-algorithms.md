@@ -176,13 +176,13 @@ It repeats the algorithm and compares the tags. If they match, he can decode the
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/c3d673aa-4eb0-439a-a6d5-000e17307779)
 
 
-* Rabin: RabinCryptosystem: RabinCryptosystem typically has low memory usage since it involves modular arithmetic operations and does not require large storage for encryption and decryption keys. The memory usage is generally not significantly affected by the file size.
+* Rabin: RabinCryptosystem: RabinCryptosystem typically has low memory usage since it involves modular arithmetic operations and does not require large storage for encryption and decryption keys. The memory usage increase with larger files.
 
-* RSA: RSA generally requires more memory compared to RabinCryptosystem due to the need for larger key sizes. The memory usage also increase with larger files since they require more operations during encryption and decryption.
+* RSA: RSA generally requires more memory compared to RabinCryptosystem due to the need for larger key sizes. The memory usage also increase with larger files, especially for  decryption.RSA requires the most computer memory to decrypt among these algorithms.
 
 * ECC: ECC is known for its compactness, resulting in lower memory usage compared to RSA. ECC utilizes smaller key sizes, which contributes to reduced memory requirements. The memory usage does not scale significantly with the file size.
 
-* ElGamal: Uses a lot of memory for encoding, but similar to ESS works for decryption.
+* ElGamal: Work similar to ESS. Does not require much memory
 
 ### Time complexity (key generation)
 ![image](https://github.com/khrystynamk/Encryption-methods-and-messenger/assets/116711583/f1b1cea1-6c31-4d5e-98c8-771edc625299)
